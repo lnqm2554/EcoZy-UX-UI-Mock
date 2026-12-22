@@ -25,7 +25,7 @@ export default function HomeScreen({ user, vouchers, onNavigate, onOpenBooking }
           <View style={styles.walletTop}>
             <View>
               <Text style={styles.walletLabel}>Số dư Eco-Coins</Text>
-              <Text style={styles.walletAmount}>
+              <Text style={[styles.walletAmount, { color: '#FFFFFF' }]}>
                 {user.eco_coins ? user.eco_coins.toLocaleString() : '2.450'}
               </Text>
             </View>
@@ -170,7 +170,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   walletAmount: {
-    color: '#FFF',
+    color: '#FFFFFF',
     fontSize: 38,
     fontWeight: '900',
     marginTop: 4,
