@@ -307,7 +307,7 @@ const styles = StyleSheet.create({
     marginTop: 10,
   },
   aiCtaText: {
-    color: THEME.colors.forest,
+    color: THEME.colors.mint,
     fontSize: 13,
     fontWeight: '700',
   },
@@ -323,7 +323,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   seeAll: {
-    color: THEME.colors.forest,
+    color: THEME.colors.mint,
     fontSize: 13,
     fontWeight: '700',
   },
@@ -383,7 +383,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.5,
   },
   tipBody: {
-    color: THEME.colors.textDark,
+    color: THEME.colors.forest,
     fontSize: 13,
     lineHeight: 19,
   },

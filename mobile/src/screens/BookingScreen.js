@@ -214,7 +214,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   cardSubText: {
-    color: THEME.colors.forest,
+    color: THEME.colors.mint,
     fontSize: 12,
     fontWeight: '600',
     marginTop: 4,
