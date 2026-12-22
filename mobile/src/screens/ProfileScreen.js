@@ -44,7 +44,7 @@ export default function ProfileScreen({ user, onOpenSettings, onOpenSupport }) {
           </View>
           <View style={styles.statBox}>
             <Text style={styles.statLabel}>Eco-Coins</Text>
-            <Text style={[styles.statNumber, { color: THEME.colors.forest }]}>
+            <Text style={[styles.statNumber, { color: '#FFFFFF' }]}>
               {user.eco_coins ? user.eco_coins.toLocaleString() : '2.450'}
             </Text>
           </View>
@@ -160,7 +160,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   statNumber: {
-    color: THEME.colors.textDark,
+    color: '#FFFFFF',
     fontSize: 22,
     fontWeight: '900',
     marginTop: 4,
