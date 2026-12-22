@@ -34,6 +34,20 @@ docker compose up --build -d
   - API Materials: `http://localhost:5000/api/materials`
 - **React Native Web Preview**: `http://localhost:19006`
 
+Docker Compose tự giữ database SQLite trong volume `backend_data`. Yêu cầu môi trường:
+- Docker Desktop đang chạy.
+- Cổng `5000`, `8081`, `19006` chưa bị ứng dụng khác sử dụng.
+
+Kiểm tra container:
+```bash
+docker compose ps
+```
+
+Xem log nếu cần:
+```bash
+docker compose logs backend mobile --tail=100
+```
+
 Để dừng ứng dụng:
 ```bash
 docker compose down
