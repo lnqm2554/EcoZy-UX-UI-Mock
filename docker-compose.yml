@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ecozy_backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    volumes:
+      - backend_data:/app
+    environment:
+      - PORT=5000
+    networks:
+      - ecozy_network
+
+  mobile:
+    build:
+      context: ./mobile
+      dockerfile: Dockerfile
+    container_name: ecozy_mobile
+    restart: unless-stopped
+    ports:
+      - "19006:19006"
+      - "8081:8081"
+    environment:
+      - CI=1
+    depends_on:
+      - backend
+    networks:
+      - ecozy_network
+
+volumes:
+  backend_data:
+
+networks:
+  ecozy_network:
+    driver: bridge
+

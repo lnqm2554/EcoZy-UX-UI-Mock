@@ -1,0 +1,898 @@
+{
+  "001": {
+    "name": "001 · EcoZy",
+    "id": "412:325",
+    "texts": [
+      "9:41",
+      "5G",
+      "001 / HỘ GIA ĐÌNH  •  BẮT ĐẦU",
+      "EcoZy",
+      "TÁI TẠO TÀI NGUYÊN"
+    ]
+  },
+  "002": {
+    "name": "002 · Bắt đầu hành trình xanh",
+    "id": "431:2",
+    "texts": [
+      "9:41",
+      "5G",
+      "EcoZy",
+      "TÁI TẠO TÀI NGUYÊN",
+      "002 • HỘ GIA ĐÌNH",
+      "+120 Eco-Coins",
+      "+ Thêm rác",
+      "Mục tiêu tuần",
+      "64%",
+      "Nhận diện bằng AI",
+      "NEW",
+      "Quét tức thì loại rác & nhận thưởng Eco-Coins",
+      "Quét bằng AI",
+      "Thu gom tận nhà",
+      "MỖI VÒNG LẶP, MỘT MẦM XANH",
+      "Rác hôm nay.",
+      "Tài nguyên ngày mai.",
+      "Hệ sinh thái phân loại & tái chế thông minh ngay trong tay bạn.",
+      "Bắt đầu hành trình xanh",
+      "Đã có tài khoản?",
+      "Đăng nhập"
+    ]
+  },
+  "003": {
+    "name": "003 · Chào mừng trở lại",
+    "id": "412:379",
+    "texts": [
+      "9:41",
+      "003 / HỘ GIA ĐÌNH   •   Đăng nhập",
+      "Chào mừng trở lại",
+      "ECOZY • HỘ GIA ĐÌNH",
+      "Tiếp nối vòng xanh.",
+      "Đăng nhập để tích điểm và đặt lịch thu gom tại nhà.",
+      "Số điện thoại\n0912 345 678",
+      "Mật khẩu\n••••••••••",
+      "Quên mật khẩu?",
+      "hoặc tiếp tục với",
+      "Tài khoản Google",
+      "ⓘ  EcoZy bảo mật thông tin của bạn. Không chia sẻ mã OTP cho bất kỳ ai.",
+      "Đăng nhập",
+      "Chưa có tài khoản? Đăng ký"
+    ]
+  },
+  "004": {
+    "name": "004 · Tạo tài khoản xanh",
+    "id": "412:392",
+    "texts": [
+      "9:41",
+      "004 / HỘ GIA ĐÌNH   •   Đăng ký",
+      "Tạo tài khoản xanh",
+      "BẮT ĐẦU TỪ MỘT HÀNH ĐỘNG NHỎ",
+      "Cùng cộng đồng biến rác thải thành giá trị.",
+      "Họ và tên",
+      "Lê Thị Nhật Vy",
+      "Số điện thoại",
+      "0912 345 678",
+      "Mật khẩu",
+      "••••••••••",
+      "✓ Ít nhất 8 ký tự",
+      "✓ Có chữ và số",
+      "Nhập lại mật khẩu",
+      "Tôi đồng ý với Điều khoản sử dụng và Chính sách bảo mật của EcoZy.",
+      "Đăng ký tài khoản",
+      "Đã có tài khoản? Đăng nhập"
+    ]
+  },
+  "005": {
+    "name": "005 · Xác thực số điện thoại",
+    "id": "412:407",
+    "texts": [
+      "9:41",
+      "005 / HỘ GIA ĐÌNH   •   Mã OTP",
+      "Xác thực số điện thoại",
+      "Kiểm tra tin nhắn nhé",
+      "Mã xác thực đã được gửi đến 0912 ••• 678.",
+      "2",
+      "8",
+      "6",
+      "4",
+      "Gửi lại mã sau 00:42",
+      "ⓘ  Mã có hiệu lực trong 5 phút. Không cung cấp OTP qua điện thoại hoặc mạng xã hội.",
+      "Kênh nhận mã  ·  Tin nhắn SMS\nHỗ trợ xác thực  ·  1900 636 812",
+      "Xác nhận mã"
+    ]
+  },
+  "006": {
+    "name": "006 · Quên mật khẩu",
+    "id": "412:423",
+    "texts": [
+      "9:41\n\n006 / HỘ GIA ĐÌNH   •   Khôi phục tài khoản\nQuên mật khẩu",
+      "Lấy lại quyền truy cập",
+      "Nhập số điện thoại đã đăng ký. Chúng tôi sẽ gửi mã để bạn đặt mật khẩu mới.",
+      "Số điện thoại\n0912 345 678",
+      "1    Xác thực số điện thoại",
+      "2    Nhập mã OTP qua SMS",
+      "3    Tạo mật khẩu mới",
+      "ⓘ  Bạn không còn sử dụng số này? Liên hệ 1900 636 812 để được hỗ trợ xác minh.",
+      "Thông tin khôi phục chỉ được dùng để bảo vệ tài khoản.",
+      "Gửi mã xác thực",
+      "Quay lại đăng nhập"
+    ]
+  },
+  "007": {
+    "name": "007 · Làm quen một chút nhé",
+    "id": "412:452",
+    "texts": [
+      "9:41",
+      "007 / HỘ GIA ĐÌNH   •   Thiết lập ban đầu",
+      "Làm quen một chút nhé",
+      "TS",
+      "Hồ sơ giúp Ve Ve thu gom đúng nơi, đúng hẹn.",
+      "Tên hiển thị\nLê Thị Nhật Vy",
+      "Địa chỉ nhà\n24 Nguyễn Thị Minh Khai, Hải Châu",
+      "Thành phố\nĐà Nẵng   ⌄",
+      "Bạn muốn bắt đầu với?",
+      "● Nhựa",
+      "Giấy",
+      "Kim loại",
+      "ⓘ  Bạn có thể thay đổi địa chỉ và loại rác thường gom trong phần Tài khoản.",
+      "Hoàn tất hồ sơ"
+    ]
+  },
+  "008": {
+    "name": "008 · Chào Lê Thị Nhật Vy 🌿",
+    "id": "412:469",
+    "texts": [
+      "9:41",
+      "008 / HỘ GIA ĐÌNH   •   Trang chủ",
+      "Chào Lê Thị Nhật Vy 🌿",
+      "24 Nguyễn Thị Minh Khai, Hải Châu ⌄",
+      "Số dư Eco-Coins",
+      "2.450",
+      "+850 điểm từ lần thu gom gần nhất ↗",
+      "Đã tái chế\n32,5 kg",
+      "Lượt thu gom\n08",
+      "Đặt lịch thu gom  ·  →\nVe Ve đến tận nhà, theo giờ bạn chọn",
+      "Ưu đãi dành cho bạn    Xem tất cả",
+      "Lá Coffee\nGiảm 30.000đ\n1.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "MẸO XANH MỖI NGÀY",
+      "Làm sạch và ép dẹt chai nhựa trước khi gửi tái chế để tiết kiệm không gian.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "009": {
+    "name": "009 · Hôm nay bạn gom gì?",
+    "id": "412:485",
+    "texts": [
+      "9:41",
+      "009 / HỘ GIA ĐÌNH   •   Quét nhanh",
+      "Hôm nay bạn gom gì?",
+      "Chạm để quét.\nBiết ngay cách phân loại.",
+      "AI giúp nhận diện nhựa, giấy và kim loại chỉ từ một bức ảnh.",
+      "Mở camera quét rác",
+      "Tác vụ nhanh",
+      "Thêm rác thủ công  ·  →\nChọn vật liệu nếu bạn đã biết loại",
+      "Giỏ rác của tôi  ·  Xem\n2 vật liệu • Ước tính 8,5 kg",
+      "Đặt lịch gom ngay  ·  →\nCó khung giờ trống trong hôm nay",
+      "ⓘ  Nhấn nút Quét rác ở giữa thanh điều hướng để mở camera bất cứ lúc nào.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "010": {
+    "name": "010 · Ưu đãi nổi bật",
+    "id": "412:496",
+    "texts": [
+      "9:41",
+      "010 / HỘ GIA ĐÌNH   •   Trang chủ",
+      "Ưu đãi nổi bật",
+      "ĐIỂM XANH, QUÀ HAY",
+      "Sống xanh có thưởng.",
+      "Bạn có 2.450 Eco-Coins để khám phá.",
+      "● Tất cả",
+      "Gần bạn",
+      "Đổi nhiều nhất",
+      "Được yêu thích tuần này",
+      "Lá Coffee\nGiảm 30.000đ\n1.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "GreenMart\nGiảm 15% giỏ xanh\n1.800 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Nhà Xanh\nTúi vải tái sử dụng\n2.000 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Ưu đãi được cập nhật mỗi tuần từ đối tác EcoZy.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "011": {
+    "name": "011 · Lịch sử thu gom",
+    "id": "412:511",
+    "texts": [
+      "9:41",
+      "011 / HỘ GIA ĐÌNH   •   Trang chủ",
+      "Lịch sử thu gom",
+      "Trong tháng 10\n4 đơn",
+      "Đã tích lũy\n2.450\nEco-Coins",
+      "● Tất cả",
+      "Đang xử lý",
+      "Hoàn thành",
+      "Tháng 10, 2026",
+      "#ECO-0842",
+      "25/10 • 10:05 • 24 Nguyễn Thị Minh Khai, Hải Châu",
+      "Nhựa PET & giấy  ·  8,5 kg\nĐiểm tích lũy  ·  +850 Eco-Coins",
+      "#ECO-0815",
+      "18/10 • 14:20 • 24 Nguyễn Thị Minh Khai, Hải Châu",
+      "Nhựa PET & giấy  ·  6,0 kg\nĐiểm tích lũy  ·  +600 Eco-Coins",
+      "#ECO-0793",
+      "11/10 • 10:15 • 24 Nguyễn Thị Minh Khai, Hải Châu",
+      "Nhựa PET & giấy  ·  4,5 kg\nĐiểm tích lũy  ·  +450 Eco-Coins",
+      "Khối lượng và điểm được xác nhận khi cân thực tế.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "012": {
+    "name": "012 · Quét rác thông minh",
+    "id": "412:528",
+    "texts": [
+      "9:41",
+      "012 / HỘ GIA ĐÌNH   •   AI phân loại",
+      "Quét rác thông minh",
+      "● Nhận diện AI",
+      "Hướng dẫn",
+      "Giữ vật thể trong khung",
+      "Đưa một vật thể vào khung",
+      "Đặt trên nền đơn giản, đủ ánh sáng và giữ điện thoại ổn định.",
+      "ⓘ  AI hỗ trợ nhận diện. Giá trị và vật liệu sẽ được xác nhận khi thu gom.",
+      "Phân loại thủ công  ·  →\nKhông tiện dùng camera? Chọn loại rác.",
+      "Chụp & nhận diện",
+      "Chọn ảnh từ thư viện"
+    ]
+  },
+  "013": {
+    "name": "013 · AI đang phân tích",
+    "id": "412:553",
+    "texts": [
+      "9:41\n\n013 / HỘ GIA ĐÌNH   •   AI phân loại\nAI đang phân tích",
+      "AI đang phân tích…",
+      "ĐANG XỬ LÝ • 68%",
+      "Đang tìm vòng đời mới…",
+      "Nhận diện vật liệu  ·  68%",
+      "✓    Đã kiểm tra chất lượng ảnh",
+      "2    Đang phân tích loại vật liệu",
+      "3    Ước tính giá trị tái chế",
+      "Quá trình thường mất vài giây. Bạn không cần chụp lại ảnh.",
+      "Hủy phân tích"
+    ]
+  },
+  "014": {
+    "name": "014 · Đã nhận diện vật liệu",
+    "id": "412:590",
+    "texts": [
+      "9:41",
+      "014 / HỘ GIA ĐÌNH   •   AI phân loại",
+      "Đã nhận diện vật liệu",
+      "ĐỘ TIN CẬY CAO • 96%",
+      "Chai nhựa PET",
+      "Nhóm 01 • Nhựa có thể tái chế",
+      "Giá tham khảo\n6.000đ\ncho mỗi kg",
+      "Điểm dự kiến\n100\nEco-Coins / kg",
+      "Vật liệu khác  ·  Giấy: 3.500đ/kg\nChuẩn bị  ·  Rửa sạch, ép dẹt",
+      "ⓘ  Tháo nắp, đổ hết nước và để chai khô trước khi thu gom. Ước tính có thể thay đổi sau khi cân.",
+      "Thêm vào giỏ rác",
+      "Quét vật thể khác"
+    ]
+  },
+  "015": {
+    "name": "015 · Thử lại một chút nhé",
+    "id": "412:606",
+    "texts": [
+      "9:41\n\n015 / HỘ GIA ĐÌNH   •   AI phân loại\nThử lại một chút nhé",
+      "Chưa nhận diện được",
+      "CHƯA NHẬN DIỆN ĐƯỢC",
+      "Ảnh hơi tối hoặc bị che khuất",
+      "EcoZy chưa xác định được vật liệu. Bạn có thể chụp lại để kết quả chính xác hơn.",
+      "Di chuyển tới nơi sáng hơn\nTránh ngược sáng và bóng đổ mạnh.",
+      "ⓘ  Chụp riêng từng vật thể, giữ cách camera khoảng 20–30 cm.",
+      "Quét lại ảnh",
+      "Chọn loại rác thủ công"
+    ]
+  },
+  "016": {
+    "name": "016 · Phân loại đúng cách",
+    "id": "412:641",
+    "texts": [
+      "9:41",
+      "016 / HỘ GIA ĐÌNH   •   Hướng dẫn thủ công",
+      "Phân loại đúng cách",
+      "Tìm vật liệu\nChai nhựa, hộp giấy, lon…",
+      "● Tái chế",
+      "Hữu cơ",
+      "Nguy hại",
+      "Những loại có thể thu gom",
+      "Nhựa PET / HDPE  ·  01 / 02\nChai nước, chai sữa • Rửa sạch, ép dẹt",
+      "Giấy & bìa carton  ·  →\nGiữ khô, tháo băng keo, gấp phẳng",
+      "Kim loại & lon nhôm  ·  →\nĐổ hết chất lỏng, không để cạnh sắc",
+      "Chai lọ thủy tinh  ·  →\nBọc riêng đồ vỡ, ghi chú cho Ve Ve",
+      "ⓘ  Pin và rác điện tử cần đưa đến điểm tiếp nhận chuyên biệt, không trộn vào giỏ rác tái chế.",
+      "Danh mục áp dụng tại Đà Nẵng.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "017": {
+    "name": "017 · Thêm vào giỏ rác",
+    "id": "412:658",
+    "texts": [
+      "9:41",
+      "017 / HỘ GIA ĐÌNH   •   AI phân loại",
+      "Thêm vào giỏ rác",
+      "Chai nhựa PET",
+      "● Nhựa PET",
+      "Giấy",
+      "Kim loại",
+      "Khối lượng ước tính (kg)\n−                 3,5                 +",
+      "Ghi chú cho Ve Ve\nChai đã rửa sạch và ép dẹt",
+      "Giá trị tham khảo  ·  21.000đ\nĐiểm dự kiến  ·  350 Eco-Coins\nGiỏ rác sau khi thêm  ·  2 loại • 8,5 kg",
+      "ⓘ  Khối lượng chính xác sẽ được cập nhật tại thời điểm thu gom.",
+      "Lưu & đặt lịch thu gom",
+      "Tiếp tục quét vật liệu khác"
+    ]
+  },
+  "018": {
+    "name": "018 · Ve Ve đến đâu?",
+    "id": "412:675",
+    "texts": [
+      "9:41",
+      "018 / HỘ GIA ĐÌNH   •   Đặt gom • 1/4",
+      "Ve Ve đến đâu?",
+      "Địa chỉ thu gom\n24 Nguyễn Thị Minh Khai, Hải Châu",
+      "Nguyễn Thị Minh Khai",
+      "ĐÀ NẴNG",
+      "━━ 200 m  •  Bản đồ minh họa",
+      "ĐÃ XÁC ĐỊNH VỊ TRÍ GPS",
+      "Dùng vị trí hiện tại  ·  ✓\nHải Châu, Đà Nẵng",
+      "Chỉ dẫn thêm\nCổng màu xanh, gọi trước 5 phút",
+      "ⓘ  Kiểm tra ghim vị trí để người thu gom tìm đúng cổng nhà bạn.",
+      "Vị trí chỉ được chia sẻ trong thời gian xử lý đơn.",
+      "Xác nhận vị trí này"
+    ]
+  },
+  "019": {
+    "name": "019 · Bạn có bao nhiêu rác?",
+    "id": "412:694",
+    "texts": [
+      "9:41",
+      "019 / HỘ GIA ĐÌNH   •   Đặt gom • 2/4",
+      "Bạn có bao nhiêu rác?",
+      "Ước lượng giúp Ve Ve chuẩn bị phương tiện phù hợp.",
+      "Nhựa PET  ·  3,5 kg\nChai nước đã làm sạch",
+      "Giấy & carton  ·  5,0 kg\nĐã gấp phẳng, giữ khô",
+      "Tổng khối lượng ước tính\n−                 8,5 kg                 +",
+      "Dưới 5 kg",
+      "● 5–10 kg",
+      "Trên 10 kg",
+      "Điểm dự kiến  ·  850 Eco-Coins\nPhí thu gom  ·  Miễn phí\nSố kiện  ·  2 túi đã phân loại",
+      "ⓘ  Đơn từ 5 kg được thu gom miễn phí trong khu vực hỗ trợ.",
+      "Tiếp tục chọn khung giờ"
+    ]
+  },
+  "020": {
+    "name": "020 · Chọn giờ thuận tiện",
+    "id": "412:709",
+    "texts": [
+      "9:41",
+      "020 / HỘ GIA ĐÌNH   •   Đặt gom • 3/4",
+      "Chọn giờ thuận tiện",
+      "Tháng 10, 2026",
+      "● CN 25/10",
+      "T2 26/10",
+      "T3 27/10",
+      "Khung giờ còn trống",
+      "09:00–11:00  ·  ●\nBuổi sáng • Còn 3 lượt",
+      "13:00–15:00  ·  ○\nBuổi chiều • Còn 5 lượt",
+      "16:00–18:00  ·  ○\nCuối ngày • Còn 2 lượt",
+      "Địa chỉ  ·  24 Nguyễn Thị Minh Khai, Hải Châu\nKhối lượng  ·  8,5 kg",
+      "ⓘ  Ve Ve sẽ gọi trước khi đến. Bạn có thể thay đổi lịch trước giờ thu gom 30 phút.",
+      "Tiếp tục xác nhận"
+    ]
+  },
+  "021": {
+    "name": "021 · Kiểm tra lịch thu gom",
+    "id": "412:725",
+    "texts": [
+      "9:41",
+      "021 / HỘ GIA ĐÌNH   •   Đặt gom • 4/4",
+      "Kiểm tra lịch thu gom",
+      "LỊCH GOM MỚI",
+      "Thông tin thu gom",
+      "Người gửi  ·  Lê Thị Nhật Vy\nĐịa chỉ  ·  24 Nguyễn Thị Minh Khai, Hải Châu, Đà Nẵng\nKhối lượng dự kiến  ·  8,5 kg\nVật liệu  ·  Nhựa PET, giấy\nKhung giờ  ·  25/10 • 09:00–11:00",
+      "Giá trị dự kiến",
+      "Tiền vật liệu  ·  38.500đ\nPhí dịch vụ  ·  0đ\nĐiểm nhận thêm  ·  850 Eco-Coins",
+      "ⓘ  Bằng việc xác nhận, bạn đồng ý cho Ve Ve liên hệ và thu gom tại địa chỉ đã chọn.",
+      "Giá trị cuối cùng được tính theo loại và khối lượng cân thực tế, có xác nhận của bạn.",
+      "Xác nhận đặt gom",
+      "Chỉnh sửa thông tin"
+    ]
+  },
+  "022": {
+    "name": "022 · Đang tìm Ve Ve gần bạn",
+    "id": "412:737",
+    "texts": [
+      "9:41",
+      "022 / HỘ GIA ĐÌNH   •   Kết nối thu gom",
+      "Đang tìm Ve Ve gần bạn",
+      "Nguyễn Thị Minh Khai",
+      "ĐÀ NẴNG",
+      "━━ 200 m  •  Bản đồ minh họa",
+      "ĐANG KẾT NỐI • 00:28",
+      "Một vòng xanh đang bắt đầu",
+      "Chúng tôi đang tìm người thu gom phù hợp trong bán kính 3 km.",
+      "✓    Đã tiếp nhận yêu cầu",
+      "2    Đang gửi đến Ve Ve gần nhất",
+      "3    Thông báo khi có người nhận",
+      "Mã yêu cầu  ·  #ECO-0842\nLịch hẹn  ·  Hôm nay, 09:00–11:00",
+      "Hủy yêu cầu thu gom"
+    ]
+  },
+  "023": {
+    "name": "023 · Hủy lịch thu gom?",
+    "id": "412:755",
+    "texts": [
+      "9:41\n\n023 / HỘ GIA ĐÌNH   •   Quản lý đơn\nHủy lịch thu gom?",
+      "ĐƠN #ECO-0842",
+      "Cho chúng tôi biết lý do để phục vụ bạn tốt hơn.",
+      "Tôi muốn đổi thời gian  ·  ●",
+      "Chưa đủ khối lượng rác  ·  ○",
+      "Tôi đã nhập sai địa chỉ  ·  ○",
+      "Lý do khác  ·  ○",
+      "Ghi chú (không bắt buộc)\nTôi có việc đột xuất, sẽ đặt lại sau.",
+      "ⓘ  Đơn chưa có người nhận nên bạn có thể hủy miễn phí. Điểm của bạn không bị ảnh hưởng.",
+      "Xác nhận hủy đơn",
+      "Giữ lại lịch thu gom"
+    ]
+  },
+  "024": {
+    "name": "024 · Ve Ve đang đến",
+    "id": "412:791",
+    "texts": [
+      "9:41",
+      "024 / HỘ GIA ĐÌNH   •   Theo dõi thu gom",
+      "Ve Ve đang đến",
+      "Nguyễn Thị Minh Khai",
+      "ĐÀ NẴNG",
+      "━━ 200 m  •  Bản đồ minh họa",
+      "DỰ KIẾN ĐẾN TRONG 8 PHÚT",
+      "TS",
+      "Lê Thị Nhật Vy\nVe Ve • 4,9 ★ • 328 chuyến",
+      "Gọi điện",
+      "Nhắn tin",
+      "Biển số xe  ·  59-C2 482.16\nKhoảng cách còn lại  ·  1,2 km",
+      "Đang di chuyển đến bạn  ·  Cập nhật 09:41",
+      "Lộ trình minh họa tại thời điểm 09:41. Vui lòng chuẩn bị rác đã phân loại trước khi Ve Ve đến.",
+      "Hủy lịch",
+      "Đánh giá sau thu gom",
+      "Chỉ có thể đánh giá sau khi Ve Ve hoàn tất thu gom."
+    ]
+  },
+  "025": {
+    "name": "025 · Bạn hài lòng chứ?",
+    "id": "412:816",
+    "texts": [
+      "9:41",
+      "025 / HỘ GIA ĐÌNH   •   Đánh giá Ve Ve",
+      "Bạn hài lòng chứ?",
+      "TS",
+      "Lê Thị Nhật Vy\nVe Ve • 4,9 ★ • 328 chuyến",
+      "Đơn hoàn thành  ·  #ECO-0842 • 10:05\nĐã thu gom  ·  8,5 kg",
+      "Một lời khen, thêm động lực",
+      "★★★★★",
+      "Rất hài lòng",
+      "● Đúng giờ",
+      "Thân thiện",
+      "Cân minh bạch",
+      "Chia sẻ trải nghiệm\nLê Thị Nhật Vy nhiệt tình, hỗ trợ phân loại rất kỹ.",
+      "ⓘ  Cảm ơn bạn đã góp phần xây dựng cộng đồng thu gom tin cậy.",
+      "Gửi đánh giá",
+      "Lịch sử thu gom"
+    ]
+  },
+  "026": {
+    "name": "026 · Chợ quà xanh",
+    "id": "412:832",
+    "texts": [
+      "9:41",
+      "026 / HỘ GIA ĐÌNH   •   Đổi thưởng",
+      "Chợ quà xanh",
+      "VÍ ĐIỂM CỦA BẠN",
+      "2.450 Eco-Coins",
+      "Tái chế đều tay, đổi quà mỗi ngày →",
+      "Tìm ưu đãi\nCà phê, mua sắm, đồ dùng…",
+      "● Tất cả",
+      "Xanh",
+      "Mua sắm",
+      "Đồ dùng",
+      "Gợi ý cho Lê Thị Nhật Vy    Xem thêm",
+      "Lá Coffee\nGiảm 30.000đ\n1.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Nhà Xanh\nTúi vải tái sử dụng\n2.000 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Điểm không quy đổi thành tiền mặt.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "027": {
+    "name": "027 · Ưu đãi theo sở thích",
+    "id": "412:848",
+    "texts": [
+      "9:41\n\n027 / HỘ GIA ĐÌNH   •   Danh mục quà xanh\nƯu đãi theo sở thích",
+      "● Xanh     Mua sắm     Đồ dùng",
+      "LỰA CHỌN BỀN VỮNG",
+      "Đổi điểm xanh.\nThêm thói quen tốt.",
+      "Ưu đãi từ các thương hiệu đồng hành cùng lối sống ít rác.",
+      "Danh mục Xanh    Điểm thấp → cao",
+      "Lá Coffee\nGiảm 30.000đ\n1.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "GreenMart\nGiảm 15% giỏ xanh\n1.800 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Nhà Xanh\nBộ ống hút tre\n2.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "028": {
+    "name": "028 · Cà phê ngon, sống xanh",
+    "id": "412:904",
+    "texts": [
+      "9:41",
+      "028 / HỘ GIA ĐÌNH   •   Chi tiết voucher",
+      "Cà phê ngon, sống xanh",
+      "LÁ COFFEE • ƯU ĐÃI ĐỘC QUYỀN",
+      "Giảm 30.000đ",
+      "Dành cho đơn đồ uống từ 80.000đ. Một chút thưởng cho hành trình xanh của bạn.",
+      "Điểm cần đổi  ·  1.200 Eco-Coins\nHiệu lực  ·  Đến 06/11/2026\nÁp dụng  ·  12 cửa hàng Đà Nẵng",
+      "Điều kiện sử dụng",
+      "Mỗi hóa đơn dùng một mã. Không áp dụng cùng ưu đãi khác. Xuất trình QR trước khi thanh toán.",
+      "ⓘ  Voucher không hoàn điểm sau khi đổi. Vui lòng kiểm tra điều kiện trước khi xác nhận.",
+      "Đổi với 1.200 Eco-Coins"
+    ]
+  },
+  "029": {
+    "name": "029 · Xác nhận đổi quà",
+    "id": "412:918",
+    "texts": [
+      "9:41",
+      "029 / HỘ GIA ĐÌNH   •   Thanh toán bằng điểm",
+      "Xác nhận đổi quà",
+      "Lá Coffee\nGiảm 30.000đ\n1.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "SỐ LƯỢNG: 01 VOUCHER",
+      "Chi tiết đổi điểm",
+      "Số dư hiện tại  ·  2.450 Eco-Coins\nĐiểm sử dụng  ·  −1.200 Eco-Coins\nSố dư sau khi đổi  ·  1.250 Eco-Coins",
+      "Voucher sẽ nằm ở đâu?",
+      "Mã ưu đãi được lưu ngay vào Ví voucher của tôi và có thể dùng tại cửa hàng Lá Coffee.",
+      "ⓘ  Đổi điểm là thao tác không thể hoàn tác. Bạn đã đọc và đồng ý với điều kiện sử dụng voucher.",
+      "Xác nhận đổi 1.200 điểm",
+      "Quay lại chi tiết"
+    ]
+  },
+  "030": {
+    "name": "030 · Quà xanh đã sẵn sàng",
+    "id": "412:930",
+    "texts": [
+      "9:41",
+      "030 / HỘ GIA ĐÌNH   •   Đổi thưởng thành công",
+      "Quà xanh đã sẵn sàng",
+      "Đổi quà thành công!",
+      "Một ly cà phê, thêm niềm vui sống xanh. Voucher đã được lưu vào ví.",
+      "✦ +1 NIỀM VUI XANH ✦",
+      "Lá Coffee\nGiảm 30.000đ\n1.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Đã sử dụng  ·  1.200 Eco-Coins\nSố dư còn lại  ·  1.250 Eco-Coins\nMã đổi thưởng  ·  DT-261025-128",
+      "ⓘ  Mang QR trong ví đến Lá Coffee và xuất trình trước khi thanh toán.",
+      "Mở voucher của tôi",
+      "Khám phá ưu đãi khác"
+    ]
+  },
+  "031": {
+    "name": "031 · Ví voucher của tôi",
+    "id": "412:942",
+    "texts": [
+      "9:41",
+      "031 / HỘ GIA ĐÌNH   •   Quà đã đổi",
+      "Ví voucher của tôi",
+      "● Có thể dùng · 2",
+      "Đã dùng · 3",
+      "Hết hạn · 1",
+      "ⓘ  Bạn có 1 voucher sắp hết hạn. Dùng ngay để không bỏ lỡ nhé!",
+      "Sẵn sàng sử dụng",
+      "Lá Coffee\nGiảm 30.000đ\n1.200 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Hết hạn 06/11/2026 • Còn 12 ngày",
+      "GreenMart\nGiảm 15% giỏ xanh\n1.800 Eco-Coins\nCòn 12 ngày • Đổi ngay →",
+      "Cách sử dụng voucher  ·  →\nMở ưu đãi → Đưa QR cho nhân viên",
+      "Không chia sẻ mã QR công khai. Voucher chỉ có hiệu lực khi chưa sử dụng.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "032": {
+    "name": "032 · Voucher Lá Coffee",
+    "id": "412:958",
+    "texts": [
+      "9:41\n\n032 / HỘ GIA ĐÌNH   •   Voucher đã đổi\nVoucher Lá Coffee",
+      "CHƯA SỬ DỤNG",
+      "Giảm 30.000đ",
+      "Cho đơn từ 80.000đ tại Lá Coffee.",
+      "LA-ECO-128042",
+      "Mã QR minh họa • không dùng để giao dịch",
+      "Hạn sử dụng  ·  06/11/2026\nNgày đổi  ·  25/10/2026 • 09:35\nĐiểm đã đổi  ·  1.200 Eco-Coins",
+      "ⓘ  Đưa mã cho nhân viên trước khi thanh toán. Mỗi mã dùng một lần, không quy đổi thành tiền mặt.",
+      "Quay lại"
+    ]
+  },
+  "033": {
+    "name": "033 · Lịch sử Eco-Coins",
+    "id": "412:982",
+    "texts": [
+      "9:41\n\n033 / HỘ GIA ĐÌNH   •   Ví điểm\nLịch sử Eco-Coins",
+      "Số dư khả dụng\n1.250\nEco-Coins • cập nhật 09:41",
+      "● Tất cả     Tích điểm     Đổi điểm",
+      "Hôm nay, 25/10",
+      "Đổi voucher Lá Coffee  ·  −1.200\n09:35 • DT-261025-128",
+      "Thu gom #ECO-0842  ·  +850\n10:05 • 8,5 kg đã xác nhận",
+      "Tuần trước",
+      "Thử thách 7 ngày xanh  ·  +200\n20/10 • Hoàn thành mục tiêu",
+      "Thu gom #ECO-0815  ·  +600\n18/10 • 6,0 kg",
+      "Điểm tích lũy từ hoạt động đã được xác nhận.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "034": {
+    "name": "034 · Nhịp sống xanh",
+    "id": "412:1032",
+    "texts": [
+      "9:41\n\n034 / HỘ GIA ĐÌNH   •   Cộng đồng\nNhịp sống xanh",
+      "● Dành cho bạn     Tin tức     Mẹo hay",
+      "GÓC MÔI TRƯỜNG • 5 PHÚT ĐỌC",
+      "Thành phố xanh bắt đầu từ mỗi mái nhà",
+      "EcoZy biên tập • 25/10/2026",
+      "Khám phá thêm    Tất cả",
+      "Bảng xếp hạng  ·  →",
+      "Thử thách tuần  ·  →",
+      "3 bước để chai nhựa sẵn sàng tái chế  ·  →\nHướng dẫn phân loại • 5 phút đọc",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "035": {
+    "name": "035 · Những người gieo xanh",
+    "id": "412:1091",
+    "texts": [
+      "9:41\n\n035 / HỘ GIA ĐÌNH   •   Bảng xếp hạng\nNhững người gieo xanh",
+      "● Tuần này     Tháng này     Khu phố",
+      "Vị trí của bạn tuần này",
+      "#12",
+      "Lê Thị Nhật Vy • 8,5 kg đã phân loại",
+      "Còn 1,5 kg để vào top 10. Cố lên nhé!",
+      "BẢNG XẾP HẠNG ĐÀ NẴNG",
+      "01 · Lê Thị Nhật Vy  ·  24,8 kg\nNgười gieo xanh • 6 lượt thu gom",
+      "02 · Lê Thị Nhật Vy  ·  21,5 kg\nSống xanh mỗi ngày",
+      "03 · Lê Thị Nhật Vy  ·  18,2 kg\nThành viên từ tháng 3",
+      "12 · Lê Thị Nhật Vy  ·  8,5 kg\nBạn đang ở đây",
+      "Tính theo khối lượng đã xác nhận • 19–25/10/2026.",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "036": {
+    "name": "036 · 7 ngày xanh hơn",
+    "id": "412:1156",
+    "texts": [
+      "9:41\n\n036 / HỘ GIA ĐÌNH   •   Thử thách tuần\n7 ngày xanh hơn",
+      "19–25/10 • CÒN 12 GIỜ",
+      "Nhà sạch rác.\nTúi đầy điểm.",
+      "Hoàn thành để nhận 200 Eco-Coins",
+      "Tiến độ của Lê Thị Nhật Vy  ·  2 / 3 nhiệm vụ",
+      "Nhiệm vụ của bạn",
+      "Quét 3 loại rác khác nhau  ·  ✓\nĐã hoàn thành • 3/3",
+      "Đặt một lịch thu gom  ·  ✓\nĐã hoàn thành • 1/1",
+      "Tái chế đủ 10 kg  ·  8,5/10\nCòn 1,5 kg nữa thôi",
+      "ⓘ  Điểm thưởng được cộng khi mọi nhiệm vụ được xác nhận trước 23:59 hôm nay.",
+      "Tiếp tục thử thách"
+    ]
+  },
+  "037": {
+    "name": "037 · Tái chế từ điều nhỏ",
+    "id": "412:1193",
+    "texts": [
+      "9:41\n\n037 / HỘ GIA ĐÌNH   •   Cẩm nang xanh\nTái chế từ điều nhỏ",
+      "HƯỚNG DẪN • 4 PHÚT ĐỌC",
+      "3 bước để chai nhựa sẵn sàng tái chế",
+      "Đội ngũ EcoZy • 24/10/2026 • 328 lượt lưu",
+      "Một chiếc chai sạch giúp việc phân loại tại trạm dễ dàng hơn. Bạn chỉ cần chuẩn bị như sau:",
+      "1. Đổ hết và tráng sạch\nLoại bỏ nước, thức ăn còn sót lại.",
+      "2. Để khô và ép dẹt\nTiết kiệm diện tích trong túi thu gom.",
+      "3. Gom riêng theo vật liệu\nĐể nắp và chai theo hướng dẫn tại trạm.",
+      "Lưu vào cẩm nang của tôi",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "038": {
+    "name": "038 · Lan tỏa vòng xanh",
+    "id": "412:1254",
+    "texts": [
+      "9:41\n\n038 / HỘ GIA ĐÌNH   •   Chia sẻ thành tích\nLan tỏa vòng xanh",
+      "ECOZY • DẤU CHÂN XANH CỦA TÔI",
+      "32,5 kg",
+      "rác đã tìm thấy vòng đời mới",
+      "Lê Thị Nhật Vy • Tháng 10/2026",
+      "8 lần thu gom. Hàng trăm lựa chọn tốt hơn.",
+      "CÙNG NHAU, MÌNH LÀM ĐƯỢC NHIỀU HƠN",
+      "Lời nhắn của bạn\nMỗi lần phân loại là một lần chọn sống xanh. Cùng mình nhé! #EcoZy",
+      "● Facebook     Zalo     Instagram",
+      "Chỉ chia sẻ thành tích, không kèm địa chỉ hoặc số điện thoại.",
+      "Chia sẻ thành tích",
+      "Quay lại"
+    ]
+  },
+  "039": {
+    "name": "039 · Góc xanh của tôi",
+    "id": "412:1282",
+    "texts": [
+      "9:41",
+      "039 / HỘ GIA ĐÌNH   •   Tài khoản",
+      "Góc xanh của tôi",
+      "NV",
+      "Lê Thị Nhật Vy\n0912 345 678 • Thành viên từ 03/2026",
+      "NGƯỜI GIEO XANH • CẤP 3",
+      "Tổng tái chế\n32,5 kg",
+      "Eco-Coins\n1.250",
+      "Thông tin cá nhân  ·  →\nTên, số điện thoại, email",
+      "Địa chỉ của tôi  ·  →\n2 địa chỉ đã lưu",
+      "Thông báo  ·  →",
+      "Hiển thị & trợ năng  ·  →",
+      "Trợ giúp & phản hồi  ·  →",
+      "EcoZy 2.4.0 • Cùng bạn khép vòng tài nguyên",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "040": {
+    "name": "040 · Chỉnh sửa thông tin",
+    "id": "412:1297",
+    "texts": [
+      "9:41\n\n040 / HỘ GIA ĐÌNH   •   Tài khoản\nChỉnh sửa thông tin",
+      "NV",
+      "Thay ảnh đại diện",
+      "Họ và tên\nLê Thị Nhật Vy",
+      "Số điện thoại đã xác thực\n0912 345 678",
+      "Email\nlethinhatvy@example.com",
+      "Ngày sinh\n15/06/1996",
+      "Giới tính (không bắt buộc)\nNữ   ⌄",
+      "ⓘ  Thay đổi số điện thoại cần xác thực lại bằng OTP để bảo vệ tài khoản.",
+      "Lưu thay đổi"
+    ]
+  },
+  "041": {
+    "name": "041 · Địa chỉ của tôi",
+    "id": "412:1324",
+    "texts": [
+      "9:41\n\n041 / HỘ GIA ĐÌNH   •   Tài khoản\nĐịa chỉ của tôi",
+      "Nguyễn Thị Minh Khai",
+      "ĐÀ NẴNG",
+      "━━ 200 m  •  Bản đồ minh họa",
+      "NHÀ RIÊNG • MẶC ĐỊNH",
+      "Lê Thị Nhật Vy · 0912 345 678",
+      "24 Nguyễn Thị Minh Khai, Hải Châu, Đà Nẵng",
+      "Ghi chú  ·  Cổng màu xanh",
+      "Chỉnh sửa địa chỉ",
+      "VĂN PHÒNG",
+      "67 Lê Lợi, Hải Châu, Đà Nẵng",
+      "Tùy chọn  ·  Sửa  •  Xóa",
+      "Lưu thay đổi"
+    ]
+  },
+  "042": {
+    "name": "042 · Thông báo theo ý bạn",
+    "id": "412:1357",
+    "texts": [
+      "9:41\n\n042 / HỘ GIA ĐÌNH   •   Cài đặt\nThông báo theo ý bạn",
+      "Chỉ nhận những điều bạn quan tâm, theo cách bạn muốn.",
+      "Hoạt động & tài khoản",
+      "Cập nhật đơn thu gom\nTrạng thái, lịch hẹn và tin nhắn Ve Ve",
+      "Biến động Eco-Coins\nTích điểm, đổi quà và điều chỉnh",
+      "Thông báo bảo mật\nĐăng nhập và thay đổi tài khoản",
+      "Khám phá & cộng đồng",
+      "Ưu đãi và voucher mới\nQuà xanh từ đối tác EcoZy",
+      "Tin tức môi trường\nMẹo phân loại và hoạt động gần bạn",
+      "Nhắc thử thách tuần\nKhông bỏ lỡ điểm thưởng",
+      "ⓘ  Thông báo hệ thống quan trọng vẫn có thể gửi để bảo vệ tài khoản của bạn.",
+      "Lưu cài đặt"
+    ]
+  },
+  "043": {
+    "name": "043 · EcoZy luôn ở đây",
+    "id": "412:1400",
+    "texts": [
+      "9:41\n\n043 / HỘ GIA ĐÌNH   •   Trung tâm trợ giúp\nEcoZy luôn ở đây",
+      "Bạn cần giúp gì?\nTìm câu hỏi hoặc vấn đề…",
+      "Cùng bạn gỡ rối.",
+      "Hỗ trợ mỗi ngày, 07:00–21:00.",
+      "Trò chuyện với EcoZy",
+      "Câu hỏi thường gặp",
+      "Làm sao để đổi lịch thu gom?  ·  →\nHướng dẫn quản lý lịch hẹn",
+      "Khi nào tôi nhận được điểm?  ·  →\nSau khi khối lượng được xác nhận",
+      "Voucher của tôi không dùng được  ·  →\nKiểm tra điều kiện và hạn sử dụng",
+      "Gọi 1900 636 812  ·  →\nHoặc email: hotro@ecozy.vn",
+      "Trang chủ",
+      "Đổi thưởng",
+      "Quét rác",
+      "Cộng đồng",
+      "Cá nhân"
+    ]
+  },
+  "044": {
+    "name": "044 · Góp ý để tốt hơn",
+    "id": "412:1465",
+    "texts": [
+      "9:41\n\n044 / HỘ GIA ĐÌNH   •   Phản hồi & báo lỗi\nGóp ý để tốt hơn",
+      "Mọi chia sẻ của bạn giúp vòng xanh vận hành tốt hơn.",
+      "● Báo lỗi     Góp ý     Thu gom",
+      "Vấn đề bạn gặp\nKhông tải được kết quả quét AI",
+      "Mô tả chi tiết\nSau khi chụp chai nhựa, màn hình xử lý dừng quá lâu dù kết nối mạng ổn định.",
+      "Thêm ảnh minh họa  ·  +\nTối đa 3 ảnh • JPG, PNG dưới 5 MB",
+      "Email nhận phản hồi\nnguyenthaison@example.com",
+      "ⓘ  EcoZy sẽ phản hồi trong 24–48 giờ. Không gửi mật khẩu hoặc OTP trong nội dung.",
+      "Gửi phản hồi"
+    ]
+  },
+  "045": {
+    "name": "045 · Hiển thị & trợ năng",
+    "id": "412:1492",
+    "texts": [
+      "9:41\n\n045 / HỘ GIA ĐÌNH   •   Cài đặt\nHiển thị & trợ năng",
+      "Dịu mắt, dễ đọc hơn.",
+      "Giao diện tối đang được bật cho toàn bộ ứng dụng.",
+      "Sáng",
+      "Tối ✓",
+      "Kích thước chữ",
+      "A",
+      "Lớn · 120%",
+      "Chuyến thu gom tiếp theo",
+      "Ve Ve sẽ đến lúc 09:00. Chuẩn bị rác đã phân loại nhé!",
+      "✓ Tăng tương phản  ·  ✓ Giảm hiệu ứng chuyển động",
+      "Áp dụng thay đổi"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Expo and Metro
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Runtime databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Docker local data
+docker-compose.override.yml

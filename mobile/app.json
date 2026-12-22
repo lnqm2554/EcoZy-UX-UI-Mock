@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "EcoZy",
+    "slug": "ecozy-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#133E2B"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
+
