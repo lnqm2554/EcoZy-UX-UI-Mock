@@ -26,7 +26,7 @@ export default function SupportFlow({ initialScreen = '043', onBack }) {
           <Text style={styles.prompt}>Bạn cần giúp gì?</Text>
           <View style={styles.searchBox}>
             <MaterialCommunityIcons name="magnify" size={20} color={THEME.colors.textSub} />
-            <TextInput value={query} onChangeText={setQuery} placeholder="Tìm câu hỏi hoặc vấn đề…" placeholderTextColor="#8E9E94" style={styles.searchInput} />
+            <TextInput value={query} onChangeText={setQuery} placeholder="Tìm câu hỏi hoặc vấn đề…" placeholderTextColor={THEME.colors.textSub} style={styles.searchInput} />
           </View>
           <View style={styles.supportBanner}>
             <MaterialCommunityIcons name="headset" size={26} color={THEME.colors.mint} />
@@ -128,7 +128,7 @@ const styles = StyleSheet.create({
   multiline: { minHeight: 96, textAlignVertical: 'top' },
   attachBox: { minHeight: 76, flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 7, backgroundColor: THEME.colors.mintBg, borderRadius: 14, padding: 13, marginBottom: 14 },
   attachTitle: { color: THEME.colors.forest, fontSize: 13, fontWeight: '700' },
-  attachSub: { width: '100%', color: THEME.colors.textSub, fontSize: 11, marginLeft: 27 },
+  attachSub: { width: '100%', color: THEME.colors.forest, fontSize: 11, marginLeft: 27 },
   notice: { flexDirection: 'row', alignItems: 'flex-start', gap: 8, backgroundColor: THEME.colors.mintBg, borderRadius: 13, padding: 12, marginBottom: 14 },
   noticeText: { flex: 1, color: THEME.colors.forest, fontSize: 12, lineHeight: 18 },
   submitButton: { minHeight: 50, alignItems: 'center', justifyContent: 'center', backgroundColor: THEME.colors.forestDark, borderRadius: 14 },

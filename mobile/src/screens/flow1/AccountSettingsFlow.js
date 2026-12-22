@@ -160,7 +160,7 @@ export default function AccountSettingsFlow({ user, onBackHome, initialScreen = 
                 <Text style={styles.settingTitle}>Ưu đãi & voucher mới</Text>
                 <Text style={styles.settingSub}>Mã giảm giá từ các đối tác xanh</Text>
               </View>
-              <MaterialCommunityIcons name="toggle-switch-off" size={36} color="#CBD5E0" />
+              <MaterialCommunityIcons name="toggle-switch-off" size={36} color={THEME.colors.textSub} />
             </View>
           </View>
         )}
@@ -173,7 +173,7 @@ export default function AccountSettingsFlow({ user, onBackHome, initialScreen = 
                 <Text style={styles.settingTitle}>Độ tương phản cao</Text>
                 <Text style={styles.settingSub}>Tối ưu độ rõ nét cho người lớn tuổi</Text>
               </View>
-              <MaterialCommunityIcons name="toggle-switch-off" size={36} color="#CBD5E0" />
+              <MaterialCommunityIcons name="toggle-switch-off" size={36} color={THEME.colors.textSub} />
             </View>
 
             <View style={styles.settingItem}>

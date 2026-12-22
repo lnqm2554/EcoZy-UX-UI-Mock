@@ -226,7 +226,7 @@ export default function App() {
             <MaterialCommunityIcons
               name={currentTab === 'home' ? 'home-variant' : 'home-variant-outline'}
               size={24}
-              color={currentTab === 'home' ? THEME.colors.mint : '#8E9E94'}
+              color={currentTab === 'home' ? THEME.colors.mint : '#F1F5EC'}
             />
             <Text style={[styles.navLabel, currentTab === 'home' && styles.navLabelActive]}>Trang chủ</Text>
           </TouchableOpacity>
@@ -238,7 +238,7 @@ export default function App() {
             <MaterialCommunityIcons
               name={currentTab === 'waste' ? 'recycle' : 'recycle-variant'}
               size={24}
-              color={currentTab === 'waste' ? THEME.colors.mint : '#8E9E94'}
+              color={currentTab === 'waste' ? THEME.colors.mint : '#F1F5EC'}
             />
             <Text style={[styles.navLabel, currentTab === 'waste' && styles.navLabelActive]}>Cẩm nang</Text>
           </TouchableOpacity>
@@ -258,7 +258,7 @@ export default function App() {
             <MaterialCommunityIcons
               name={currentTab === 'community' ? 'account-group' : 'account-group-outline'}
               size={24}
-              color={currentTab === 'community' ? THEME.colors.mint : '#8E9E94'}
+              color={currentTab === 'community' ? THEME.colors.mint : '#F1F5EC'}
             />
             <Text style={[styles.navLabel, currentTab === 'community' && styles.navLabelActive]}>Cộng đồng</Text>
           </TouchableOpacity>
@@ -270,7 +270,7 @@ export default function App() {
             <MaterialCommunityIcons
               name={currentTab === 'profile' || currentTab === 'settings' ? 'account' : 'account-outline'}
               size={24}
-              color={currentTab === 'profile' || currentTab === 'settings' ? THEME.colors.mint : '#8E9E94'}
+              color={currentTab === 'profile' || currentTab === 'settings' ? THEME.colors.mint : '#F1F5EC'}
             />
             <Text style={[styles.navLabel, (currentTab === 'profile' || currentTab === 'settings') && styles.navLabelActive]}>Cá nhân</Text>
           </TouchableOpacity>
@@ -318,13 +318,13 @@ const styles = StyleSheet.create({
   },
   navLabel: {
     fontSize: 10,
-    color: '#8E9E94',
-    fontWeight: '600',
+    color: '#F1F5EC',
+    fontWeight: '700',
     marginTop: 3,
   },
   navLabelActive: {
-    color: THEME.colors.forest,
-    fontWeight: '800',
+    color: THEME.colors.mint,
+    fontWeight: '900',
   },
   centerScanBtn: {
     top: -16,

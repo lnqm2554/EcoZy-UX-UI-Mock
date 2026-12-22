@@ -213,7 +213,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   hintSub: {
-    color: '#CBD5E0',
+    color: THEME.colors.textSub,
     fontSize: 11,
     textAlign: 'center',
     marginTop: 2,
@@ -266,7 +266,7 @@ const styles = StyleSheet.create({
   errorText: { color: THEME.colors.textSub, fontSize: 13, lineHeight: 19, textAlign: 'center', marginTop: 6, marginBottom: 16 },
   errorTip: { width: '100%', flexDirection: 'row', alignItems: 'center', backgroundColor: THEME.colors.mintBg, borderRadius: 14, padding: 13, marginBottom: 12 },
   errorTipText: { marginLeft: 10 },
-  errorTipTitle: { color: THEME.colors.textDark, fontSize: 13, fontWeight: '800' },
+  errorTipTitle: { color: THEME.colors.forest, fontSize: 13, fontWeight: '800' },
   errorNote: { color: THEME.colors.textSub, fontSize: 11, lineHeight: 16, marginBottom: 10 },
   analyzingTitle: {
     color: THEME.colors.textDark,

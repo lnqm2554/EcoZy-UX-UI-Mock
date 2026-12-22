@@ -1145,7 +1145,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   inputLabel003: {
-    color: '#5A6E62',
+    color: THEME.colors.textSub,
     fontSize: 12,
     fontWeight: '700',
     marginBottom: 4,
@@ -1189,7 +1189,7 @@ const styles = StyleSheet.create({
     marginVertical: 8,
   },
   authSwitchSub: {
-    color: '#5A6E62',
+    color: THEME.colors.textSub,
     fontSize: 13,
   },
   authSwitchBold: {
@@ -1208,7 +1208,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#E2ECE5',
   },
   separatorText: {
-    color: '#8E9E94',
+    color: THEME.colors.textSub,
     fontSize: 12,
     marginHorizontal: 12,
   },
@@ -1230,7 +1230,7 @@ const styles = StyleSheet.create({
     marginLeft: 10,
   },
   securityNotice003: {
-    color: '#8E9E94',
+    color: THEME.colors.textSub,
     fontSize: 11,
     lineHeight: 16,
     textAlign: 'center',
@@ -1380,7 +1380,7 @@ const styles = StyleSheet.create({
     lineHeight: 26,
   },
   channelSub005: {
-    color: '#5A6E62',
+    color: THEME.colors.textSub,
     fontSize: 11,
     marginTop: 2,
   },
@@ -1416,7 +1416,7 @@ const styles = StyleSheet.create({
     marginBottom: 6,
   },
   forgotHeroSub006: {
-    color: '#5A6E62',
+    color: THEME.colors.textSub,
     fontSize: 13,
     lineHeight: 19,
   },

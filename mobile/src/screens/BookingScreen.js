@@ -247,7 +247,7 @@ const styles = StyleSheet.create({
     fontWeight: '900',
   },
   estCoinsText: {
-    color: THEME.colors.forest,
+    color: THEME.colors.mint,
     fontSize: 13,
     fontWeight: '700',
     marginTop: 6,

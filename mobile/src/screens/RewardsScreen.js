@@ -53,7 +53,7 @@ export default function RewardsScreen({ userCoins, vouchers, onRedeemSuccess, in
           <MaterialCommunityIcons name="magnify" size={20} color={THEME.colors.textSub} />
           <TextInput
             placeholder="Tìm ưu đãi Cà phê, mua sắm, đồ dùng..."
-            placeholderTextColor="#A0AEC0"
+            placeholderTextColor={THEME.colors.textSub}
             style={styles.searchInput}
             value={search}
             onChangeText={setSearch}

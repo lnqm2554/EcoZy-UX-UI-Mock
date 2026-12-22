@@ -107,8 +107,8 @@ export default function VoucherFlow({ screen, setScreen, voucher, vouchers, user
             <Text style={styles.sectionTitle}>Sẵn sàng sử dụng</Text>
             {(vouchers.length ? vouchers : [item]).map((entry) => voucherRow(entry))}
             <TouchableOpacity style={styles.usageCard} onPress={() => setScreen('032')}>
-              <Text style={styles.brand}>Cách sử dụng voucher  ·  →</Text>
-              <Text style={styles.description}>Mở ưu đãi → Đưa QR cho nhân viên</Text>
+              <Text style={[styles.brand, { color: THEME.colors.forest }]}>Cách sử dụng voucher  ·  →</Text>
+              <Text style={[styles.description, { color: THEME.colors.forest }]}>Mở ưu đãi → Đưa QR cho nhân viên</Text>
             </TouchableOpacity>
             <Text style={styles.terms}>Không chia sẻ mã QR công khai. Voucher chỉ có hiệu lực khi chưa sử dụng.</Text>
           </>

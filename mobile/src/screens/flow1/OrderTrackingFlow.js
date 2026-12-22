@@ -200,7 +200,7 @@ export default function OrderTrackingFlow({ onBackHome }) {
                 <MaterialCommunityIcons
                   name={star <= rating ? 'star' : 'star-outline'}
                   size={36}
-                  color={star <= rating ? '#F39C12' : '#CBD5E0'}
+                  color={star <= rating ? '#F39C12' : THEME.colors.textSub}
                 />
               </TouchableOpacity>
             ))}
