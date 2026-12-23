@@ -75,8 +75,19 @@ export default function BookingScreen({ userAddress, onBookConfirmed, onCancel }
                 <TouchableOpacity onPress={() => setSelectedKg(selectedKg + 0.5)}><MaterialCommunityIcons name="plus" size={22} color={THEME.colors.forest} /></TouchableOpacity>
               </View>
               <View style={styles.optionRow}>
-                {['Dưới 5 kg', '5–10 kg', 'Trên 10 kg'].map((range) => (
-                  <View key={range} style={[styles.rangeChip, (range === '5–10 kg' && selectedKg >= 5 && selectedKg <= 10) && styles.optionChipActive]}><Text style={styles.optionChipText}>{range}</Text></View>
+                {[
+                  { label: 'Dưới 5 kg', kg: 4.5, active: (kg) => kg < 5 },
+                  { label: '5–10 kg', kg: 8.5, active: (kg) => kg >= 5 && kg <= 10 },
+                  { label: 'Trên 10 kg', kg: 12.5, active: (kg) => kg > 10 },
+                ].map((range) => (
+                  <TouchableOpacity
+                    key={range.label}
+                    style={[styles.rangeChip, range.active(selectedKg) && styles.optionChipActive]}
+                    onPress={() => setSelectedKg(range.kg)}
+                    activeOpacity={0.75}
+                  >
+                    <Text style={[styles.optionChipText, range.active(selectedKg) && styles.optionChipTextActive]}>{range.label}</Text>
+                  </TouchableOpacity>
                 ))}
               </View>
             </View>
